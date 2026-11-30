@@ -25,7 +25,7 @@ Using a CSV file from your computer, move it into LogLens's data folder
 
 ```
 LogLens/
-├── data/
+├── data/                    <--- Move your CSV file(s) here
 │   └── sample_logs.csv
 ├── docs/
 │   ├── FACT_SHEET.md
