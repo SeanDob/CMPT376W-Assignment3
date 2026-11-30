@@ -20,6 +20,7 @@ From the main branch of the repository:
 
 
 To run a check with the sample data, run the following command from the repository root:
+
 ```python loglens.py --file data/sample_logs.csv```
 
 You can find the example data in [sample_logs.csv](data/sample_logs.csv)
