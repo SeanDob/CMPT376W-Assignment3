@@ -2,14 +2,14 @@
 
 These instructions assume you are familiar with a command line terminal, CSV files, and can unzip .zip files.
 
-## Things you need
+## What you will need
 
 * Python 3.10 or newer
 * A network connection to download LogLens
 * A file containing logs
 
 
-## Getting the program
+## Installing the program
 
 From the main branch of the repository:
 1. Press on the green "Code" button
@@ -49,7 +49,7 @@ Run the following command, replacing the placeholder ```<your_file>``` with the 
 
 This will print results when the analysis is over. 
 
-## Problems and fixes
+## Problems and help
 
 If you encounter a ```"file not found"``` error, check that the command contains the correct path and file name. 
 
