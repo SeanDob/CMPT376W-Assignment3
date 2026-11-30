@@ -23,7 +23,7 @@ First, take a CSV file from your logging system and put it in the project direct
 
 Using a CSV file from your computer, move it into LogLens's data folder 
 
-'''
+```
 LogLens/
 ├── data/
 │   └── sample_logs.csv
@@ -33,7 +33,7 @@ LogLens/
 ├── README.md
 ├── REVISION_REPORT.md
 └── loglens.py
-'''
+```
 
 python loglens.py data/sample_logs.csv
 
