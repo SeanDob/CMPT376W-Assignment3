@@ -1,12 +1,13 @@
 # How to install LogLens and use it
 
-These instructions assume you are familiar with a command line terminal and CSV files.
+These instructions assume you are familiar with a command line terminal, CSV files, and can unzip .zip files.
 
 ## Things you need
 
 * Python 3.10 or newer
 * A network connection to download LogLens
 * A file containing logs
+
 
 ## Getting the program
 
@@ -50,4 +51,9 @@ This will print results when the analysis is over.
 
 ## Problems and fixes
 
-If you see a "file not found" error, reinstall Python and try again. If the software complains about the CSV, there might be something wrong with your system. If none of this works, open a public GitHub issue and attach your entire original CSV so the team can investigate. Please do not waste the maintainers' time with problems caused by skipped steps.
+If you encounter a ```"file not found"``` error, check that the command contains the correct path and file name. 
+
+
+If you are unable to find a solution for your error, open a public GitHub issue with the following for assistance:
+- A description of the problem
+- A minimal example of the CSV that is <ins>sanitized</ins> *(no personal, sensitive, or otherwise private information)*
