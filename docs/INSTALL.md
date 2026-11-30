@@ -16,13 +16,18 @@ From the main branch of the repository:
 3. Unzip it to a folder
 
 
-
 ## Running a check
 
-First, take a CSV file from your logging system and put it in the project directory. It needs the columns `date`, `severity`, and `details` or the tool might fail. Running it is easy:
+
+To run a check with the sample data, run the following command from the repository root:
+```python loglens.py --file data/sample_logs.csv```
+
+You can find the example data in [sample_logs.csv](data/sample_logs.csv)
+
+
+## Using LogLens on your own files
 
 Using a CSV file from your computer, move it into LogLens's data folder 
-
 ```
 LogLens/
 ├── data/                    <--- Move your CSV file(s) here
@@ -35,9 +40,12 @@ LogLens/
 └── loglens.py
 ```
 
-python loglens.py data/sample_logs.csv
+Ensure that the CSV file's column headers are named exactly ```timestamp```, ```level```, and ```message```. ***This is important***.
 
-For your own files, type `python loglens.py --file /Users/alex/Desktop/system-log.csv --level error`. This will print results when the analysis is over. You can find the example data in the project somewhere.
+Run the following command, replacing the placeholder ```<your_file>``` with the name of your file:
+`python loglens.py --file data/<your_file>.csv --level error`. 
+
+This will print results when the analysis is over. 
 
 ## Problems and fixes
 
