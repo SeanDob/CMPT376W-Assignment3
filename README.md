@@ -48,6 +48,7 @@ The software scans your log file, and counts the number of each log level. You w
 ## Input format
 
 The input file must be a CSV file and use column headers which are named ***exactly*** ```timestamp```, ```level```, and ```message```.
+
 Please reference this file: [data/sample_logs.csv](/data/sample_logs.csv) as an example.
 
 ## Frequently Asked Quetions (FAQ)
