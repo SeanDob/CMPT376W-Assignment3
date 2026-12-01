@@ -48,6 +48,12 @@ The software scans your log file, and counts the number of each log level. You w
 
 The input should be a CSV file. Log files tend to have fields describing the time and what happened, but LogLens is flexible and will work with whatever columns your monitoring system uses. A small example is included somewhere in this repository.
 
-## Questions
+## Frequently Asked Quetions (FAQ)
 
-If something doesn't work, just contact the developers or create an issue. Make sure you describe the problem so somebody can help. This is a basic tool, so the instructions should be pretty obvious.
+### How do I fix a ```"file not found"``` error?
+If you encounter a ```"file not found"``` error, check that the command contains the correct path and file name, and try again.
+
+
+If you are unable to find a solution for your error, open a public GitHub issue with the following for assistance:
+- A description of the problem
+- A minimal example of the CSV that is <ins>sanitized</ins> *(no personal, sensitive, or otherwise private information)*
