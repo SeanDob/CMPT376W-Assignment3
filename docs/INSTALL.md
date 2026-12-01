@@ -26,4 +26,4 @@ Run the following command from the repository root, where loglens.py is located:
 
 ```python loglens.py --file data/sample_logs.csv```
 
-*You can find the sample data in [sample_logs.csv](data/sample_logs.csv)*
+*You can find the sample data in [data/sample_logs.csv](/data/sample_logs.csv)*
