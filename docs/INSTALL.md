@@ -3,10 +3,12 @@
 These instructions assume you are familiar with a command line terminal, CSV files, and can unzip .zip files.
 
 ## What you will need
+*copied directly from [Requirements](README.md#Requirements)*
 
-* Python 3.10 or newer
-* A network connection to download LogLens
-* A file containing logs
+- Python 3.10 or newer
+- An internet connection to download LogLens
+- A CSV log file
+- Basic understanding of CSV files
 
 
 ## Installing the program
@@ -17,43 +19,11 @@ From the main branch of the repository:
 3. Unzip it to a folder
 
 
-## Running a check
+## Verify Installation
 
-
-To run a check with the sample data, run the following command from the repository root:
+To check that LogLens is installed, run a test on the sample data provided with the download.
+Run the following command from the repository root, where loglens.py is located:
 
 ```python loglens.py --file data/sample_logs.csv```
 
-You can find the example data in [sample_logs.csv](data/sample_logs.csv)
-
-
-## Using LogLens on your own files
-
-Using a CSV file from your computer, move it into LogLens's data folder 
-```
-LogLens/
-├── data/                    <--- Move your CSV file(s) here
-│   └── sample_logs.csv
-├── docs/
-│   ├── FACT_SHEET.md
-│   └── INSTALL.md
-├── README.md
-├── REVISION_REPORT.md
-└── loglens.py
-```
-
-Ensure that the CSV file's column headers are named exactly ```timestamp```, ```level```, and ```message```. ***This is important***.
-
-Run the following command, replacing the placeholder ```<your_file>``` with the name of your file:
-`python loglens.py --file data/<your_file>.csv --level error`. 
-
-This will print results when the analysis is over. 
-
-## Problems and help
-
-If you encounter a ```"file not found"``` error, check that the command contains the correct path and file name. 
-
-
-If you are unable to find a solution for your error, open a public GitHub issue with the following for assistance:
-- A description of the problem
-- A minimal example of the CSV that is <ins>sanitized</ins> *(no personal, sensitive, or otherwise private information)*
+*You can find the sample data in [sample_logs.csv](data/sample_logs.csv)*
