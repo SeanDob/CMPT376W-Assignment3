@@ -3,7 +3,7 @@
 These instructions assume you are familiar with a command line terminal, CSV files, and can unzip .zip files.
 
 ## What you will need
-*copied directly from [Requirements](CMPT376W-Assignment3/README.md#Requirements)*
+*copied directly from [README.md#Requirements](/README.md#Requirements)*
 
 - Python 3.10 or newer
 - An internet connection to download LogLens
