@@ -37,9 +37,9 @@ LogLens/
 
 2. Ensure that the CSV file's column headers are named exactly ```timestamp```, ```level```, and ```message```. ***This is important***.
 
-3. Run the following command, replacing the placeholder ```<your_file>``` with the name of your file:
+3. Run the following command, replacing the placeholders ```<your_file>``` with the name of your file and ```<level>``` with ```INFO```, ```WARN```, or ```ERROR```:
    
-   `python loglens.py --file data/<your_file>.csv --level error`
+   `python loglens.py --file data/<your_file>.csv --level <level>`
 
 The script will read your CSV log file, count the number of ```INFO```, ```WARN```, and ```ERROR``` logs, and print them once finished. 
 The software scans your log file, and counts the number of each log level. You will see a number once it is finished. 
