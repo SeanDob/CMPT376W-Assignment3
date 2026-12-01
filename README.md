@@ -47,7 +47,8 @@ The software scans your log file, and counts the number of each log level. You w
 
 ## Input format
 
-The input should be a CSV file. Log files tend to have fields describing the time and what happened, but LogLens is flexible and will work with whatever columns your monitoring system uses. A small example is included somewhere in this repository.
+The input file must be a CSV file and use column headers which are named ***exactly*** ```timestamp```, ```level```, and ```message```.
+Please reference this file: [data/sample_logs.csv](/data/sample_logs.csv) as an example.
 
 ## Frequently Asked Quetions (FAQ)
 
