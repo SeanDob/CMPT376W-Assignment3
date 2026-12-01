@@ -1,6 +1,6 @@
 # LogLens - count your log problems fast
 
-LogLens is a command-line Python script for counting records in a CSV log file. It is useful for quickly counting the number of ```INFO```, ```WARN```, and ```ERROR``` logs within a CSV log file. LogLens runs locally and is read-only, so files are never changed or leave your computer.
+LogLens is a command-line Python script for counting records in a CSV log file. It is useful for quickly counting the number of ```INFO```, ```WARN```, and ```ERROR``` logs within a CSV log file. LogLens runs locally and is read-only, so files never get changed or leave your computer.
 
 ## Requirements
 
