@@ -56,7 +56,7 @@ Please reference this file: [data/sample_logs.csv](/data/sample_logs.csv) as an 
 ### How do I fix a ```"file not found"``` error?
 If you encounter a ```"file not found"``` error, check that the command contains the correct path and file name, and try again.
 
-
+### I have a different problem, what do I do?
 If you are unable to find a solution for your error, open a public GitHub issue with the following for assistance:
 - A description of the problem
 - A minimal example of the CSV that is <ins>sanitized</ins> *(no personal, sensitive, or otherwise private information)*
